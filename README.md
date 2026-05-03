@@ -1,0 +1,1 @@
+[![Build Status](https://dev.azure.com/talalalwgit/DevProject/_apis/build/status%2Ftwesabibusiness-hash.gitapp?branchName=master)](https://dev.azure.com/talalalwgit/DevProject/_build/latest?definitionId=1&branchName=master)
